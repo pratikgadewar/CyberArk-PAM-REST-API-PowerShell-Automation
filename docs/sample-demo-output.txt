@@ -1,0 +1,13 @@
+DEMO SAFES
+DEMO-WINDOWS: HTTP 201, created
+DEMO-LINUX: HTTP 201, created
+DEMO-DATABASE: HTTP 201, created
+DEMO-PENDING: HTTP 403, Demonstration approval required.
+DEMO ACCOUNTS
+demo-win-admin: HTTP 201, created
+demo-linux-admin: HTTP 201, created
+demo-db-service: HTTP 201, created
+demo-db-pending: HTTP 403, Demonstration approval required.
+demo-no-safe: HTTP 409, Create the fictional Safe first.
+Final safes: 4
+Final accounts: 4

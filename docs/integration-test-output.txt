@@ -1,0 +1,12 @@
+test_account_create_and_conflict (test_mock_api.MockApiTests.test_account_create_and_conflict) ... ok
+test_health_and_seed (test_mock_api.MockApiTests.test_health_and_seed) ... ok
+test_missing_safe_rejected (test_mock_api.MockApiTests.test_missing_safe_rejected) ... ok
+test_pending_approval (test_mock_api.MockApiTests.test_pending_approval) ... ok
+test_real_target_and_unknown_field_rejected (test_mock_api.MockApiTests.test_real_target_and_unknown_field_rejected) ... ok
+test_safe_create_and_idempotence (test_mock_api.MockApiTests.test_safe_create_and_idempotence) ... ok
+test_unknown_route (test_mock_api.MockApiTests.test_unknown_route) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.080s
+
+OK

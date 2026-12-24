@@ -1,0 +1,6 @@
+AccountName,Target,Safe,Platform,Approval
+demo-win-admin,win01.example.invalid,DEMO-WINDOWS,Windows,APPROVED
+demo-linux-admin,linux01.example.invalid,DEMO-LINUX,Linux,APPROVED
+demo-db-service,db01.example.invalid,DEMO-DATABASE,Database,APPROVED
+demo-db-pending,db02.example.invalid,DEMO-DATABASE,Database,PENDING
+demo-no-safe,linux02.example.invalid,DEMO-MISSING,Linux,APPROVED
