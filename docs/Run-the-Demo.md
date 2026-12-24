@@ -42,6 +42,13 @@ pwsh -NoProfile -File ./powershell/Export-DemoPamReport.ps1
 
 Expected data after a fresh server start and successful execution: four Safe records and four account records, including one seeded record in each collection. The pending rows are skipped by the PowerShell samples. The account with a missing Safe is expected to show an Error; no record is created. The read-only report writes two CSV files under `output/`.
 
-The PowerShell scripts were not executed during preparation because PowerShell was not installed in the test environment. Treat these counts as expected for that client until you run and compare. The independent Python demo verified the corresponding HTTP workflow.
+The PowerShell automation workflows were successfully
+executed on macOS on 25 December 2026 using the local
+mock REST API. All expected inventory totals were
+observed, and both CSV reports were generated.
+
+See [Verified Test Results](Verified-Test-Results.md)
+and [Execution Evidence](evidence/) for details.
+The independent Python demo verified the corresponding HTTP workflow.
 
 Stop the server with Ctrl+C. No data persists. Add your own screenshots only after actual execution, displaying only the fictional demo data.
