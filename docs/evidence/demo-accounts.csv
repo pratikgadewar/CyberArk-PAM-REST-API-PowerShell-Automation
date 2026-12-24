@@ -1,0 +1,5 @@
+"accountName","target","safe","platform","approval"
+"demo-baseline","baseline.example.invalid","DEMO-BASELINE","Linux","APPROVED"
+"demo-db-service","db01.example.invalid","DEMO-DATABASE","Database","APPROVED"
+"demo-linux-admin","linux01.example.invalid","DEMO-LINUX","Linux","APPROVED"
+"demo-win-admin","win01.example.invalid","DEMO-WINDOWS","Windows","APPROVED"
