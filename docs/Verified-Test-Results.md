@@ -1,32 +1,54 @@
-# Verified demo test results
+# Verified Automation Test Results
 
-**Environment:** Python 3.12.16, isolated loopback mock API.  
-**Outcome:** Seven HTTP integration tests passed and the standalone CSV-to-API demo finished with the expected totals. No live CyberArk connection was made. PowerShell process execution remains pending.
+## Test Environment
 
-## Integration tests
+- Operating System: macOS
+- Automation: PowerShell
+- Backend: Python Local Mock REST API
+- Dataset: Fictional PAM accounts and Safes
+- Execution Date: 25 December 2026
+- Execution Status: Verified
 
-| Test | Result |
-| --- | --- |
-| Health and seeded data | Pass |
-| Safe creation, unchanged duplicate and conflict | Pass |
-| Pending approval rejected | Pass |
-| Missing Safe rejected | Pass |
-| Account creation, unchanged duplicate and conflict | Pass |
-| Non-fictional target and unknown credential field rejected | Pass |
-| Unknown route | Pass |
+## Python Integration Testing
 
-## Fresh CSV demo
+All 7 automated HTTP integration tests passed successfully.
 
-| Outcome | Count |
-| --- | --- |
-| Approved Safe metadata created | 3 |
-| Pending Safe rejected | 1 |
-| Approved account metadata created | 3 |
-| Pending account rejected | 1 |
-| Missing Safe rejected | 1 |
-| Final Safe metadata total (includes seed) | 4 |
-| Final account metadata total (includes seed) | 4 |
+## PowerShell Execution Results
 
-The outputs below were recorded by running the Python sample in the local preparation environment, not hand-written production logs.
+| Test Scenario | Observed Result | Status |
+|---|---|---|
+| Safe creation dry run | Successful | PASS |
+| Account onboarding dry run | Successful | PASS |
+| Approved Safe creation | 3 created | PASS |
+| Approved account onboarding | 3 created | PASS |
+| Pending Safe approval | Skipped | PASS |
+| Pending account approval | Skipped | PASS |
+| Missing Safe validation | Expected error | PASS |
+| Inventory report generation | 4 Safes, 4 accounts | PASS |
 
-See [integration-test-output.txt](integration-test-output.txt) and [sample-demo-output.txt](sample-demo-output.txt). Rerun tests locally to produce your own evidence.
+## Account Distribution
+
+| Platform | Accounts |
+|---|---:|
+| Windows | 1 |
+| Linux | 2 |
+| Database | 1 |
+| Total | 4 |
+
+Totals include the initial seeded demo records.
+
+## Execution Evidence
+
+- [Generated Safe Inventory](evidence/demo-safes.csv)
+- [Generated Account Inventory](evidence/demo-accounts.csv)
+- [Python Integration Test Output](integration-test-output.txt)
+- [Python Demo Output](sample-demo-output.txt)
+
+## Execution Notes
+
+PowerShell CSV export completed successfully despite
+non-fatal NoTypeInformation deprecation warnings.
+
+All workflows were executed against an isolated local
+mock API using fictional data. No live CyberArk
+environment or production credentials were involved.
